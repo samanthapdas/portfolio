@@ -75,6 +75,21 @@ content:
     type: boolean
     default: true
     description: Desmarque pra esconder o projeto do site sem apagar.
+  - name: areas
+    label: Área
+    type: select
+    description: Em qual filtro da home o projeto aparece. Dá pra marcar mais de uma.
+    options:
+      multiple: true
+      values:
+      - value: campanhas
+        label: Campanhas
+      - value: eventos
+        label: Eventos
+      - value: marcas
+        label: Marcas
+      - value: casamentos
+        label: Casamentos
   - name: capa
     label: Capa (imagem, GIF ou vídeo MP4)
     type: file
@@ -307,15 +322,23 @@ content:
     type: object
     fields:
     - name: titulo
-      label: Título
+      label: Saudação
       type: string
+      description: 'Ex: Oi! Eu sou a **Sam** :)  (o que estiver entre ** fica em negrito)'
     - name: titulo_en
-      label: Título (EN)
+      label: Saudação (EN)
       type: string
       description: Deixe em branco pra usar o texto em português.
     - name: foto
       label: Foto
       type: image
+    - name: destaque
+      label: Frase de destaque (grande, no topo)
+      type: text
+    - name: destaque_en
+      label: Frase de destaque (grande, no topo) (EN)
+      type: text
+      description: Deixe em branco pra usar o texto em português.
     - name: texto
       label: Texto
       type: rich-text
@@ -324,7 +347,7 @@ content:
       type: rich-text
       description: Deixe em branco pra usar o texto em português.
     - name: listas
-      label: Listas (Experiência, Clientes…)
+      label: Listas (Clientes, O que eu faço…)
       type: object
       list: true
       fields:
@@ -334,7 +357,7 @@ content:
       - name: titulo_en
         label: Título da lista (EN)
         type: string
-        description: 'Ex: Experience, Services, Clients'
+        description: 'Ex: Clients, What I do'
       - name: itens
         label: Itens
         type: string
@@ -343,4 +366,90 @@ content:
         label: Itens (EN)
         type: string
         list: true
+        description: Deixe em branco pra usar o texto em português.
+    - name: frase
+      label: Frase grande (formação, antes da Experiência)
+      type: text
+    - name: frase_en
+      label: Frase grande (formação, antes da Experiência) (EN)
+      type: text
+      description: Deixe em branco pra usar o texto em português.
+    - name: experiencia
+      label: Experiência
+      type: object
+      list: true
+      fields:
+      - name: periodo
+        label: Período
+        type: string
+        description: 'Ex: 2026 — Hoje'
+      - name: periodo_en
+        label: Período (EN)
+        type: string
+        description: Deixe em branco pra usar o texto em português.
+      - name: cargo
+        label: Cargo
+        type: string
+      - name: cargo_en
+        label: Cargo (EN)
+        type: string
+        description: Deixe em branco pra usar o texto em português.
+      - name: empresa
+        label: Empresa
+        type: string
+      - name: empresa_en
+        label: Empresa (EN)
+        type: string
+        description: Deixe em branco pra usar o texto em português.
+      - name: descricao
+        label: Descrição
+        type: text
+      - name: descricao_en
+        label: Descrição (EN)
+        type: text
+        description: Deixe em branco pra usar o texto em português.
+    - name: formacao
+      label: Formação
+      type: object
+      list: true
+      fields:
+      - name: periodo
+        label: Período
+        type: string
+      - name: periodo_en
+        label: Período (EN)
+        type: string
+        description: Deixe em branco pra usar o texto em português.
+      - name: curso
+        label: Curso
+        type: string
+      - name: curso_en
+        label: Curso (EN)
+        type: string
+        description: Deixe em branco pra usar o texto em português.
+      - name: instituicao
+        label: Instituição
+        type: string
+      - name: instituicao_en
+        label: Instituição (EN)
+        type: string
+        description: Deixe em branco pra usar o texto em português.
+    - name: idiomas
+      label: Idiomas
+      type: object
+      list: true
+      fields:
+      - name: idioma
+        label: Idioma
+        type: string
+      - name: idioma_en
+        label: Idioma (EN)
+        type: string
+        description: Deixe em branco pra usar o texto em português.
+      - name: nivel
+        label: Nível
+        type: string
+      - name: nivel_en
+        label: Nível (EN)
+        type: string
         description: Deixe em branco pra usar o texto em português.
