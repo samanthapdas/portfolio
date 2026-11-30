@@ -97,6 +97,14 @@
           "Serpro",
           "Embratur"
         ]
+      },
+      {
+        "titulo": "Línguas",
+        "titulo_en": "Languages",
+        "itens": [
+          "Português (nativo)",
+          "Inglês (fluente)"
+        ]
       }
     ]
   }
