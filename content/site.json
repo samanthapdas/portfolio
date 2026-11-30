@@ -27,57 +27,17 @@
     "linkedin": "https://www.linkedin.com/in/samanthapdas/"
   },
   "sobre": {
-    "titulo": "Oi!",
-    "titulo_en": "Hi!",
-    "foto": "/media/capa-1.jpg",
-    "texto": "Visual designer com mais de 10 anos de experiência em identidade visual, direção de arte e comunicação para campanhas, eventos e projetos culturais.  \nFormada em Design Gráfico e pós-graduanda em Branding pela FAAP, crio sistemas visuais completos para marcas e projetos, pensando na comunicação em todos os pontos de contato com o público, sejam eles físicos ou digitais.  \nAo longo da carreira, trabalhei em campanhas para a CAIXA, Loterias CAIXA, EMBRATUR e Serpro, além de projetos na área de entretenimento como Ensaios da Anitta, Numanice, Na Praia Festival e Festival MESKLA.  \nCuriosa demais para me definir de uma única maneira, transito entre o cultural e o institucional, entre o feito à mão e o feito com inteligência artificial. Meu olhar nasce da internet, da arte, da cultura pop, da literatura e da fotografia. Desde pequena, a comunicação visual é a minha principal maneira de traduzir o mundo, e cada referência nova vira repertório. É isso que levo para cada projeto.",
-    "texto_en": "I'm a visual designer and art director with over a decade of experience creating brand identities and campaigns, especially for events, entertainment and culture.\n\nI design complete visual systems that hold up everywhere a brand shows up, from a social post to a festival stage. I studied Graphic Design and I'm currently doing an MBA in Branding at FAAP.\n\nMy clients include CAIXA, one of Brazil's largest banks, and its national lottery, plus government clients like EMBRATUR (Brazil's tourism board) and Serpro (the federal data and tech company). On the entertainment side, I've worked on concert series for Anitta and Ludmilla (Ensaios da Anitta and Numanice) and on festivals like Na Praia and MESKLA.\n\nI'm too curious to stick to one lane, and visual communication has been my way of making sense of the world since I was a kid. I work across culture and corporate, handmade and AI-generated, and my references come from the internet, art, pop culture, books and photography. Everything I see becomes part of my toolkit, and that's what I bring to every project.",
+    "titulo": "Oi! Eu sou a **Sam** :)",
+    "titulo_en": "Hi! I'm **Sam** :)",
+    "foto": "/media/sobre-foto.jpg",
+    "destaque": "Visual designer com mais de 10 anos de experiência em identidade visual, direção de arte e comunicação para campanhas, eventos e projetos culturais.",
+    "destaque_en": "I'm a visual designer and art director with over a decade of experience creating brand identities and campaigns, especially for events, entertainment and culture.",
+    "texto": "<p>Crio sistemas visuais completos para marcas e projetos, pensando na comunicação em todos os pontos de contato com o público, sejam eles físicos ou digitais.</p><p>Ao longo da carreira, trabalhei em campanhas para a CAIXA, Loterias CAIXA, EMBRATUR e Serpro, além de projetos na área de entretenimento como Ensaios da Anitta, Numanice, Na Praia Festival e Festival MESKLA.</p><p>Curiosa demais para me definir de uma única maneira, transito entre o cultural e o institucional, entre o feito à mão e o feito com inteligência artificial. Meu olhar nasce da internet, da arte, da cultura pop, da literatura e da fotografia. Desde pequena, a comunicação visual é a minha principal maneira de traduzir o mundo, e cada referência nova vira repertório. É isso que levo para cada projeto.</p>",
+    "texto_en": "<p>I design complete visual systems that hold up everywhere a brand shows up, from a social post to a festival stage.</p><p>My clients include CAIXA, one of Brazil's largest banks, and its national lottery, plus government clients like EMBRATUR (Brazil's tourism board) and Serpro (the federal data and tech company). On the entertainment side, I've worked on concert series for Anitta and Ludmilla (Ensaios da Anitta and Numanice) and on festivals like Na Praia and MESKLA.</p><p>I'm too curious to stick to one lane, and visual communication has been my way of making sense of the world since I was a kid. I work across culture and corporate, handmade and AI-generated, and my references come from the internet, art, pop culture, books and photography. Everything I see becomes part of my toolkit, and that's what I bring to every project.</p>",
     "listas": [
       {
-        "titulo": "Experiência",
-        "itens": [
-          "Diretora de arte · Binder (2026 – atual)",
-          "Coordenadora de design · R2.com.vc (2024 – 2025)",
-          "Visual designer · R2.com.vc (2022 – 2024)",
-          "Editora de vídeos · Laura Vicente (2022 – 2024)",
-          "Coordenadora de criação · Agência Mentha (2021 – 2022)",
-          "Visual designer · Agência Mentha (2020 – 2021)",
-          "Custodian · Walt Disney World, Orlando (2016 – 2017)"
-        ],
-        "itens_en": [
-          "Art Director · Binder (2026 – present)",
-          "Design Coordinator · R2.com.vc (2024 – 2025)",
-          "Visual Designer · R2.com.vc (2022 – 2024)",
-          "Video Editor · Laura Vicente (2022 – 2024)",
-          "Creative Coordinator · Mentha Agency (2021 – 2022)",
-          "Visual Designer · Mentha Agency (2020 – 2021)",
-          "Custodian · Walt Disney World, Orlando (2016 – 2017)"
-        ]
-      },
-      {
-        "titulo": "Serviços",
-        "titulo_en": "Services",
-        "itens": [
-          "Direção de arte",
-          "Branding e identidade de marca",
-          "Campanhas",
-          "Design para eventos",
-          "Key visual",
-          "Social media",
-          "Embalagem"
-        ],
-        "itens_en": [
-          "Art direction",
-          "Branding",
-          "Campaigns",
-          "Event design",
-          "Key visual",
-          "Social media",
-          "Packaging"
-        ]
-      },
-      {
         "titulo": "Clientes",
+        "titulo_en": "Clients",
         "itens": [
           "CAIXA",
           "Loterias CAIXA",
@@ -93,16 +53,144 @@
           "Carnaval do Mané",
           "Ministério do Desenvolvimento Agrário",
           "Serpro",
-          "Embratur"
+          "EMBRATUR"
+        ],
+        "itens_en": [
+          "CAIXA",
+          "Loterias CAIXA",
+          "Ensaios da Anitta",
+          "Numanice",
+          "Dominguinho",
+          "This is Marília Mendonça",
+          "PaGGodin com Léo Santana",
+          "Alok Aurea Tour",
+          "Na Praia Festival",
+          "Festival MESKLA",
+          "Verão R2",
+          "Carnaval do Mané",
+          "Brazilian Ministry of Agrarian Development",
+          "Serpro",
+          "EMBRATUR"
         ]
       },
       {
-        "titulo": "Línguas",
-        "titulo_en": "Languages",
+        "titulo": "O que eu faço",
+        "titulo_en": "What I do",
         "itens": [
-          "Português (nativo)",
-          "Inglês (fluente)"
+          "Direção de arte",
+          "Branding e identidade de marca",
+          "Campanhas",
+          "Design para eventos",
+          "Key visual",
+          "Social media",
+          "Embalagem"
+        ],
+        "itens_en": [
+          "Art direction",
+          "Branding & brand identity",
+          "Campaigns",
+          "Event design",
+          "Key visuals",
+          "Social media",
+          "Packaging"
         ]
+      }
+    ],
+    "frase": "Formada em Design Gráfico e pós-graduanda em Branding pela FAAP. Antes disso, passei 4 semestres no curso de Jornalismo, o que explica a mania de começar todo projeto pela história que ele quer contar.",
+    "frase_en": "I have a degree in Graphic Design and I'm doing an MBA in Branding at FAAP. Before that, I spent two years studying Journalism, which explains why every project I take on starts with the story it wants to tell.",
+    "experiencia": [
+      {
+        "periodo": "2026 — Hoje",
+        "periodo_en": "2026 — Present",
+        "cargo": "Diretora de arte",
+        "cargo_en": "Art Director",
+        "empresa": "Agência Binder",
+        "empresa_en": "Binder Agency",
+        "descricao": "Desenvolvimento de comunicação Always-On e campanhas de concorrência para a CAIXA Econômica Federal. Criação de peças para redes sociais, anúncios, email marketing, banners e cartelas de vídeo, com desdobramentos para múltiplos formatos e plataformas — Instagram, TikTok, LinkedIn e canais institucionais.",
+        "descricao_en": "Always-on communication and pitch campaigns for CAIXA, one of Brazil's largest banks. Social media, ads, email marketing, banners and video end cards, adapted across formats and platforms, from Instagram, TikTok and LinkedIn to corporate channels."
+      },
+      {
+        "periodo": "2024 — 2025",
+        "cargo": "Coordenadora de design",
+        "cargo_en": "Design Coordinator",
+        "empresa": "R2.COM.VC",
+        "descricao": "Liderança da equipe de design e organização dos processos criativos. Criação de key visuals e desdobramentos para festivais e eventos de grande porte e alcance nacional, com aplicações em diferentes campanhas e pontos de contato.",
+        "descricao_en": "Led the design team and organized creative processes. Developed key visuals and campaign systems for large-scale festivals and national events, with applications across multiple touchpoints."
+      },
+      {
+        "periodo": "2022 — 2024",
+        "cargo": "Visual designer",
+        "cargo_en": "Visual Designer",
+        "empresa": "R2.COM.VC",
+        "descricao": "Desenvolvimento de identidades visuais para eventos e produtos da marca. Criação e desdobramento de campanhas em materiais digitais e físicos.",
+        "descricao_en": "Developed visual identities for events and brand projects. Created and adapted campaign materials across digital and physical formats."
+      },
+      {
+        "periodo": "2022 — 2024",
+        "cargo": "Editora de vídeos",
+        "cargo_en": "Video Editor",
+        "empresa": "Laura Vicente",
+        "descricao": "Planejamento de conteúdo para redes sociais e edição de vídeos para Laura Vicente, creator e apresentadora da TV Globo / Multishow / Canal BIS.",
+        "descricao_en": "Content planning and video editing for social media for Laura Vicente, a content creator and TV host for Globo, Multishow and Canal BIS."
+      },
+      {
+        "periodo": "2021 — 2022",
+        "cargo": "Coordenadora de criação",
+        "cargo_en": "Creative Coordinator",
+        "empresa": "Agência Mentha",
+        "empresa_en": "Mentha Agency",
+        "descricao": "Liderança da equipe de criação e organização dos processos internos. Desenvolvimento de conceitos e condução criativa de campanhas e projetos.",
+        "descricao_en": "Led the creative team and structured internal processes. Developed concepts and led the creative direction of campaigns and projects."
+      },
+      {
+        "periodo": "2020 — 2021",
+        "cargo": "Visual designer",
+        "cargo_en": "Visual Designer",
+        "empresa": "Agência Mentha",
+        "empresa_en": "Mentha Agency",
+        "descricao": "Desenvolvimento de projetos de branding, editorial e campanhas. Criação de identidades visuais e desdobramentos para formatos online e offline.",
+        "descricao_en": "Worked on branding, editorial and campaign projects. Developed visual identities and design systems for digital and print formats."
+      },
+      {
+        "periodo": "2016 — 2017",
+        "cargo": "Custodian",
+        "empresa": "Walt Disney World — Orlando, FL",
+        "descricao": "Experiência internacional atuando na operação de parques e resorts da Walt Disney World, com foco em atendimento ao público e nos padrões de qualidade e experiência da marca.",
+        "descricao_en": "International experience working in park and resort operations at Walt Disney World. Focused on guest experience and maintaining high standards of quality and brand consistency in a large-scale environment."
+      }
+    ],
+    "formacao": [
+      {
+        "periodo": "2026 — 2027",
+        "curso": "MBA em Branding",
+        "curso_en": "MBA in Branding",
+        "instituicao": "FAAP"
+      },
+      {
+        "periodo": "2015 — 2016",
+        "curso": "Design Gráfico",
+        "curso_en": "Graphic Design",
+        "instituicao": "Centro Universitário IESB"
+      },
+      {
+        "periodo": "2013 — 2015",
+        "curso": "Jornalismo",
+        "curso_en": "Journalism",
+        "instituicao": "Centro Universitário IESB"
+      }
+    ],
+    "idiomas": [
+      {
+        "idioma": "Português",
+        "idioma_en": "Portuguese",
+        "nivel": "Nativo",
+        "nivel_en": "Native"
+      },
+      {
+        "idioma": "Inglês",
+        "idioma_en": "English",
+        "nivel": "Fluente",
+        "nivel_en": "Fluent"
       }
     ]
   }
